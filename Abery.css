@@ -12,7 +12,6 @@ body {
 }
 .abery {
     position:relative;
-    width: 700px;
-    height: auto;
+    scale:100%;
     left: 20%;
 }
